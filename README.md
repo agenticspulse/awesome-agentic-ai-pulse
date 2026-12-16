@@ -101,6 +101,7 @@ Comparison of the most widely adopted frameworks for building production multi-a
 ### Productivity & Knowledge
 - **[Notion / Slack / Linear MCP servers](https://github.com/modelcontextprotocol/servers)** — Growing set of official and community connectors.
 - **[Memory MCP patterns](https://modelcontextprotocol.io)** — Reference implementations for persistent agent memory.
+- **[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp)** — Zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`) exposing 6 read-only clinical tools across 41 medical/nutrition calculators and an 8-language evidence-based health knowledge graph; skills and markdown directory are CC-BY-4.0 while the hosted MCP endpoint runs on healthvietnam.com.
 
 > Prefer servers that implement proper authentication, rate limiting, and structured error responses. Avoid unmaintained community servers in production paths.
 
