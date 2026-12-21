@@ -101,6 +101,7 @@ Comparison of the most widely adopted frameworks for building production multi-a
 ### Productivity & Knowledge
 - **[Notion / Slack / Linear MCP servers](https://github.com/modelcontextprotocol/servers)** — Growing set of official and community connectors.
 - **[Memory MCP patterns](https://modelcontextprotocol.io)** — Reference implementations for persistent agent memory.
+- **[ReMynd](https://github.com/move37-com/remynd-mcp)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 > Prefer servers that implement proper authentication, rate limiting, and structured error responses. Avoid unmaintained community servers in production paths.
 
