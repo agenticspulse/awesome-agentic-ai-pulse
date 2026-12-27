@@ -121,6 +121,7 @@ Production multi-agent systems fail in non-obvious ways: infinite loops, silent 
 - **[Helicone](https://www.helicone.ai)** — Proxy-based cost monitoring, caching, and rate limiting.
 - **[Guardrails AI](https://www.guardrailsai.com)** / **[NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** — Input/output validation and topical control.
 - **Loop & recursion detection** — Prefer frameworks with native step limits and graph-level cycle detection (LangGraph checkpointing is particularly effective here).
+- **[DeepEval and Ragas observed execution reference](https://github.com/AIGovDev/aigov-technical-notes/blob/a1abc319165cb586b594785fbfc9256467456533/evaluation-reference.md)** — Runnable native evaluation examples score unauthorized writes or document releases from separate local state observations, rather than agent claims; synthetic fixed cases, no model judge.
 
 ### Recommended Minimal Stack (2026)
 1. LangGraph or CrewAI for orchestration
