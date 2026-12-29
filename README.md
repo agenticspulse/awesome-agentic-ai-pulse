@@ -115,6 +115,7 @@ Production multi-agent systems fail in non-obvious ways: infinite loops, silent 
 - **[Arize Phoenix](https://phoenix.arize.com)** — Open-source observability focused on tracing, evaluations, and latency analysis. Strong OpenTelemetry support.
 - **[LangSmith](https://smith.langchain.com)** — Deep integration with LangChain/LangGraph ecosystems. Dataset-based evaluation and production monitoring.
 - **[AgentOps](https://www.agentops.ai)** — Agent-specific analytics, session replay, and cost tracking.
+- **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** — Compare n8n mission manifests and inspect the measured model response alongside the tool outcome.
 
 ### Evaluation & Safety
 - **[Braintrust](https://www.braintrust.dev)** — Enterprise evaluation platform with strong support for agent trajectories.
